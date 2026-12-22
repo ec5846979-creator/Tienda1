@@ -1,0 +1,14 @@
+MI TIENDA - app instalable (funciona sin internet)
+
+1) Sube TODOS estos archivos (en la misma carpeta) a un alojamiento web con HTTPS:
+   Netlify (app.netlify.com/drop), Cloudflare Pages o GitHub Pages.
+2) Abre el enlace en el telefono, con internet o VPN, UNA vez.
+3) Instalala:
+   - Android (Chrome): menu de tres puntos > "Instalar app".
+   - iPhone (Safari): Compartir > "Agregar a pantalla de inicio".
+4) Desde ese momento abre sin internet ni VPN.
+
+IMPORTANTE
+- Los datos se guardan en cada telefono. No se comparten entre equipos.
+- Haz respaldo seguido: pestana Caja > "Respaldo completo".
+  Para pasar datos a otro telefono: Caja > "Restaurar un respaldo".
